@@ -1,3 +1,4 @@
 Menu
 Home
 FAQ
+Temperature
